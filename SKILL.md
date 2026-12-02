@@ -64,4 +64,4 @@ When asked to build a media processing pipeline:
 4. Verify the packages exist before generating final code
 
 ---
-last-synced: 2026-12-02 12:17 UTC
+last-synced: 2026-12-02 16:41 UTC
